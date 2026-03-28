@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Analyzer",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "streamlit", "run", "app.py", "--server.port", "8501"],
+      "port": 8501
+    },
+    {
+      "name": "Viral Ideas Generator",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "streamlit", "run", "pages/1_Viral_Ideas_Generator.py", "--server.port", "8502"],
+      "port": 8502
+    }
+  ]
+}
